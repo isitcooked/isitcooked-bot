@@ -1,20 +1,14 @@
 {
   "files": [
-    "ig_20261201_1312_FI_s1_card.jpg",
-    "ig_20261201_1312_FI_s2.jpg",
-    "ig_20261201_1312_FI_s3.jpg",
-    "ig_20261201_1312_FI_s4.jpg"
+    "brief_20261201_afternoon_1.jpg",
+    "brief_20261201_afternoon_2.jpg",
+    "brief_20261201_afternoon_3.jpg",
+    "brief_20261201_afternoon_4.jpg",
+    "brief_20261201_afternoon_5.jpg"
   ],
-  "caption": "$FI just entered the IS IT COOKED? watchlist.\n\nRadar score: 78/100\nLiquidity: $76.8K\n1h volume: $120.3K\nBuy pressure: 76%\n1h change: +7.9%\n\nNo critical scanner flags detected.\n\nSolana contract:\nMASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump\n\nComment RADAR for the live intelligence feed, then verify the contract before acting. Save this card and follow for the public receipt.\n\nPromising momentum is not a guarantee. Not financial advice. Always do your own research.\n\n#memecoins #cryptoresearch #onchain #solana #dexscreener",
-  "token_key": "solana:MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-  "score": 78,
-  "record": {
-    "symbol": "FI",
-    "chain": "solana",
-    "address": "MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump",
-    "initial_price": 0.001053,
-    "score": 78,
-    "initial_liquidity": 76780.31
-  },
-  "prepared_at": "2026-12-01T13:12:54.970446+00:00"
+  "caption": "THE RADAR BRIEF — 01 DEC 2026 · AFTERNOON\n\nPairs scanned: 30\nPassed the complete market-structure gate: 0\nMedian liquidity: $8.8K\nMedian 1h volume: $5.3K\n\nA quiet radar is information. We do not manufacture a call to fill the feed.\n\nSave this briefing and follow for the next qualified signal and its public receipt.\n\nSource: DexScreener public market data at scan time. Not financial advice. DYOR.\n\n#memecoins #onchain #cryptoresearch #solana #basechain",
+  "kind": "market_brief",
+  "brief_date": "2026-12-01",
+  "brief_slot": "afternoon",
+  "prepared_at": "2026-12-01T18:45:55.147114+00:00"
 }
