@@ -1,14 +1,14 @@
 {
   "files": [
-    "brief_20261201_afternoon_1.jpg",
-    "brief_20261201_afternoon_2.jpg",
-    "brief_20261201_afternoon_3.jpg",
-    "brief_20261201_afternoon_4.jpg",
-    "brief_20261201_afternoon_5.jpg"
+    "brief_20261202_morning_1.jpg",
+    "brief_20261202_morning_2.jpg",
+    "brief_20261202_morning_3.jpg",
+    "brief_20261202_morning_4.jpg",
+    "brief_20261202_morning_5.jpg"
   ],
-  "caption": "THE RADAR BRIEF — 01 DEC 2026 · AFTERNOON\n\nPairs scanned: 30\nPassed the complete market-structure gate: 0\nMedian liquidity: $8.8K\nMedian 1h volume: $5.3K\n\nA quiet radar is information. We do not manufacture a call to fill the feed.\n\nSave this briefing and follow for the next qualified signal and its public receipt.\n\nSource: DexScreener public market data at scan time. Not financial advice. DYOR.\n\n#memecoins #onchain #cryptoresearch #solana #basechain",
+  "caption": "THE RADAR BRIEF — 02 DEC 2026 · MORNING\n\nPairs scanned: 30\nPassed the complete market-structure gate: 1\nMedian liquidity: $3.1K\nMedian 1h volume: $3.3K\n\nA quiet radar is information. We do not manufacture a call to fill the feed.\n\nSave this briefing and follow for the next qualified signal and its public receipt.\n\nSource: DexScreener public market data at scan time. Not financial advice. DYOR.\n\n#memecoins #onchain #cryptoresearch #solana #basechain",
   "kind": "market_brief",
-  "brief_date": "2026-12-01",
-  "brief_slot": "afternoon",
-  "prepared_at": "2026-12-01T18:45:55.147114+00:00"
+  "brief_date": "2026-12-02",
+  "brief_slot": "morning",
+  "prepared_at": "2026-12-02T13:14:07.008344+00:00"
 }
