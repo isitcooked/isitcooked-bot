@@ -145,5 +145,16 @@
     },
     "peak_change_pct": 0.0,
     "last_price": 2.101e-06
+  },
+  {
+    "symbol": "Flokimas",
+    "chain": "solana",
+    "address": "8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump",
+    "initial_price": 0.0009186,
+    "score": 73,
+    "initial_liquidity": 63455.23,
+    "published_at": 1796731447.0189428,
+    "checkpoints": {},
+    "peak_change_pct": 0
   }
 ]
