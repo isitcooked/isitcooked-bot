@@ -159,9 +159,14 @@
         "change_pct": -48.33,
         "observed_after_h": 2.2,
         "price": 0.0004746
+      },
+      "24h": {
+        "change_pct": -99.85,
+        "observed_after_h": 24.5,
+        "price": 1.397e-06
       }
     },
     "peak_change_pct": 0.0,
-    "last_price": 0.0004746
+    "last_price": 1.397e-06
   }
 ]
