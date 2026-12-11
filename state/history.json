@@ -168,5 +168,16 @@
     },
     "peak_change_pct": 0.0,
     "last_price": 1.397e-06
+  },
+  {
+    "symbol": "PUNCH",
+    "chain": "solana",
+    "address": "F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump",
+    "initial_price": 0.0005747,
+    "score": 71,
+    "initial_liquidity": 94259.16,
+    "published_at": 1797012948.6700144,
+    "checkpoints": {},
+    "peak_change_pct": 0
   }
 ]
