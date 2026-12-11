@@ -177,7 +177,14 @@
     "score": 71,
     "initial_liquidity": 94259.16,
     "published_at": 1797012948.6700144,
-    "checkpoints": {},
-    "peak_change_pct": 0
+    "checkpoints": {
+      "1h": {
+        "change_pct": -99.81,
+        "observed_after_h": 3.6,
+        "price": 1.08e-06
+      }
+    },
+    "peak_change_pct": 0.0,
+    "last_price": 1.08e-06
   }
 ]
