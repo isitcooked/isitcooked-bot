@@ -191,5 +191,16 @@
     },
     "peak_change_pct": 0.0,
     "last_price": 1.103e-06
+  },
+  {
+    "symbol": "BI",
+    "chain": "solana",
+    "address": "DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump",
+    "initial_price": 0.000139,
+    "score": 70,
+    "initial_liquidity": 46569.51,
+    "published_at": 1797323536.6073613,
+    "checkpoints": {},
+    "peak_change_pct": 0
   }
 ]
