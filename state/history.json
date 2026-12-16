@@ -164,10 +164,15 @@
         "change_pct": -99.85,
         "observed_after_h": 24.5,
         "price": 1.397e-06
+      },
+      "7d": {
+        "change_pct": -99.87,
+        "observed_after_h": 200.2,
+        "price": 1.179e-06
       }
     },
     "peak_change_pct": 0.0,
-    "last_price": 1.397e-06
+    "last_price": 1.179e-06
   },
   {
     "symbol": "PUNCH",
