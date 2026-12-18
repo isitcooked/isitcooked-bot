@@ -192,10 +192,15 @@
         "change_pct": -99.81,
         "observed_after_h": 34.9,
         "price": 1.103e-06
+      },
+      "7d": {
+        "change_pct": -99.82,
+        "observed_after_h": 170.6,
+        "price": 1.059e-06
       }
     },
     "peak_change_pct": 0.0,
-    "last_price": 1.103e-06
+    "last_price": 1.059e-06
   },
   {
     "symbol": "BI",
